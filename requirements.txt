@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+optuna
+sweetviz
+seaborn
+matplotlib
+inflection
+jupyter
